@@ -1,0 +1,24 @@
+# Dataset & runtime artifacts (stored on Hugging Face / generated during training)
+FungiTastic/
+outputs/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.tar.zst
+*.zip
+*.sha256
+
+# Python & Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
